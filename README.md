@@ -4,38 +4,24 @@ Final-year Computer Engineering at SPPU, Pune. Three internships across applied 
 
 ## Selected work
 
-### 01 · Agentic Commerce Gateway
-`Python` `FastAPI` `Razorpay` `Ed25519` `SQLite`
-**[Live demo](https://agentic-commerce-gatewayy.vercel.app) · [Code](https://github.com/sanket-sonwane/agentic-commerce-gateway)**
-
-A commerce layer that makes a normal merchant transactable by unknown AI buyers. Server-authoritative pricing, Ed25519-signed user intent, idempotent order finalization and a SHA-256 hash-chained audit trail. The model reasons about the purchase; it never touches the money. Runs a real Razorpay test-mode transaction end to end.
-
-### 02 · Learning to Defer — Context-Aware CPU Scheduling
-`Python` `eBPF` `libbpf` `Linux` `Parquet`
-**[Code](https://github.com/sanket-sonwane/Learning-to-Defer-Module-1)**
-
-The measurement layer for a scheduler that decides when *not* to run a process. Captures scheduler events through libbpf CO-RE and a ring buffer, collects `/proc` counters and PSI pressure series, and synchronizes them into 500 ms observation windows behind a PASS / QUARANTINE / FAIL QA gate. The model and the RUN/DEFER decision are deliberately a later module.
-
-### 03 · Sara — Real-Time Voice Agent
-`FastAPI` `WebRTC` `Sarvam ASR/TTS` `asyncio`
-**[Code](https://github.com/sanket-sonwane/Sara-Portfolio-Voice-Agent)**
-
-A browser voice agent that answers questions about my work and can be interrupted mid-sentence. Cascaded pipeline — WebRTC audio → VAD/endpointing → streaming ASR → fact lookup + LLM + tools → streaming TTS — with generation-scoped cancellation that kills stale tokens, tool results and audio the moment a new utterance arrives. The latency budget is written down in `docs/pipeline.md`.
-
-### 04 · VisionMitra — Assistive Navigation
-`React Native` `FastAPI` `YOLOv8` `MongoDB` `OSM/GTFS`
-**[Code](https://github.com/sanket-sonwane/VisionMitra)**
-
-An accessibility-first mobility assistant for visually impaired users. Real-time obstacle awareness from YOLOv8 with temporal smoothing and risk levels, voice and haptic guidance, segmented journey planning (walk → transit → walk) over OpenStreetMap and public-transport stops, and an SOS flow that attaches location to emergency messages.
+<p align="center">
+  <a href="https://github.com/sanket-sonwane/madhavbaug-v2"><img src="assets/card-madhavbaug.svg" width="49%" alt="Madhavbaug — clinic management platform: WhatsApp patient engagement, AI-assisted monitoring, rule-based clinical alerts and treatment-level profitability analysis"></a>
+  <a href="https://agentic-commerce-gatewayy.vercel.app"><img src="assets/card-acg.svg" width="49%" alt="Agentic Commerce Gateway — live demo: makes a normal merchant transactable by unknown AI buyers; the model reasons, deterministic policy moves the money"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/sanket-sonwane/Sara-Portfolio-Voice-Agent"><img src="assets/card-sara.svg" width="49%" alt="Sara — real-time browser voice agent you can interrupt mid-sentence; generation-scoped cancellation kills stale tokens, tool results and audio"></a>
+  <a href="https://class-node-quiz.vercel.app"><img src="assets/card-classnode.svg" width="49%" alt="ClassNode — live demo: real-time multiplayer quizzes, live analytics and scheduled assessments for classrooms, 100+ weekly users"></a>
+</p>
+<p align="center"><sub>Source: <a href="https://github.com/sanket-sonwane/agentic-commerce-gateway">Agentic Commerce Gateway</a> · <a href="https://github.com/sanket-sonwane/ClassNode-Quiz">ClassNode</a></sub></p>
 
 ## Also shipped
 
 | Project | What it does | Stack | |
 | --- | --- | --- | --- |
-| **ClassNode** | Real-time quiz and classroom platform, 100+ weekly users | React · TypeScript · Supabase | [Live](https://class-node-quiz.vercel.app) · [Code](https://github.com/sanket-sonwane/ClassNode-Quiz) |
+| **Learning to Defer** | Measurement layer for context-aware CPU scheduling — eBPF scheduler events, PSI series, Parquet windows | Python · eBPF · libbpf · Parquet | [Code](https://github.com/sanket-sonwane/Learning-to-Defer-Module-1) |
+| **VisionMitra** | Assistive navigation for visually impaired users — YOLOv8 obstacle awareness, OSM/GTFS journey planning, SOS | React Native · FastAPI · YOLOv8 · MongoDB | [Code](https://github.com/sanket-sonwane/VisionMitra) |
 | **QAForge** | Multi-agent code audit console: API mapping, adversarial probes, narrative reports | LangGraph · FastAPI · Next.js 15 | [Code](https://github.com/sanket-sonwane/QA-Agent-) |
 | **LexiGraph** | Legal-document review that cites or abstains, with evidence tiers | pgvector · FastAPI · Docker | [Code](https://github.com/sanket-sonwane/LexiGraph) |
-| **Madhavbaug v2** | Clinic management with WhatsApp engagement and rule-based clinical alerts | FastAPI · Celery · PostgreSQL | [Code](https://github.com/sanket-sonwane/madhavbaug-v2) |
 | **NemotronGuard** | Real-time SDN attack detection with Nemotron incident explanations | Ryu · Mininet · Nemotron | [Code](https://github.com/sanket-sonwane/NVIDIA-Nemotron-3-Contest) |
 | **SŌL Café** | Scroll-driven café site where the light advances through one day | Next.js · TypeScript | [Live](https://sol-cafe-phi.vercel.app) · [Code](https://github.com/sanket-sonwane/SOL-cafe) |
 
