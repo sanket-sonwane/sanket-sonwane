@@ -1,253 +1,67 @@
-# Sanket Sonwane
+[![Sanket Sonwane — AI Engineer](assets/hero.svg)](https://sanket--sonwane.vercel.app)
 
-```
-Engineer  |  AI/ML · Systems · Software · Security · Embedded/IoT
-```
+Final-year Computer Engineering at SPPU, Pune. Three internships across applied AI research, industrial automation and 5G network security. Most of what I build sits where a probabilistic model meets state it isn't allowed to corrupt — which is why the work below is careful about who decides.
 
-Final-year Computer Engineering student, building and experimenting across
-artificial intelligence, systems software, computer networks, security, and
-connected devices.
+## Selected work
 
-Most of my work sits at the seams between layers — an application or model on
-top, and the operating system, network, infrastructure, or physical device
-underneath it. I'm drawn to problems where the interesting part is the wiring
-between those layers rather than any single component. I'm still working across
-domains and building the depth to specialize in one of them.
+### 01 · Agentic Commerce Gateway
+`Python` `FastAPI` `Razorpay` `Ed25519` `SQLite`
+**[Live demo](https://agentic-commerce-gatewayy.vercel.app) · [Code](https://github.com/sanket-sonwane/agentic-commerce-gateway)**
 
----
+A commerce layer that makes a normal merchant transactable by unknown AI buyers. Server-authoritative pricing, Ed25519-signed user intent, idempotent order finalization and a SHA-256 hash-chained audit trail. The model reasons about the purchase; it never touches the money. Runs a real Razorpay test-mode transaction end to end.
 
-## What I Work On
+### 02 · Learning to Defer — Context-Aware CPU Scheduling
+`Python` `eBPF` `libbpf` `Linux` `Parquet`
+**[Code](https://github.com/sanket-sonwane/Learning-to-Defer-Module-1)**
 
-| Area | What it covers |
-| --- | --- |
-| 🤖 **Intelligent Systems** | AI/ML, LLMs, RAG, model integration, agentic systems, computer vision |
-| ⚙️ **Systems & Software** | Python, backend services, Linux, operating systems, databases, APIs |
-| 🔐 **Security & Networks** | Cybersecurity, SDN, network security, MEC security, traffic analysis |
-| 🔌 **Embedded & IoT** | Microcontrollers, sensors, Arduino, hardware/software integration |
-| 👁️ **Vision & Automation** | Photogrammetry, image processing, camera control, industrial automation |
-| ☁️ **Infrastructure** | Docker, PostgreSQL, MongoDB, vector databases, cloud fundamentals |
+The measurement layer for a scheduler that decides when *not* to run a process. Captures scheduler events through libbpf CO-RE and a ring buffer, collects `/proc` counters and PSI pressure series, and synchronizes them into 500 ms observation windows behind a PASS / QUARANTINE / FAIL QA gate. The model and the RUN/DEFER decision are deliberately a later module.
 
----
+### 03 · Sara — Real-Time Voice Agent
+`FastAPI` `WebRTC` `Sarvam ASR/TTS` `asyncio`
+**[Code](https://github.com/sanket-sonwane/Sara-Portfolio-Voice-Agent)**
 
-## Engineering Philosophy
+A browser voice agent that answers questions about my work and can be interrupted mid-sentence. Cascaded pipeline — WebRTC audio → VAD/endpointing → streaming ASR → fact lookup + LLM + tools → streaming TTS — with generation-scoped cancellation that kills stale tokens, tool results and audio the moment a new utterance arrives. The latency budget is written down in `docs/pipeline.md`.
 
-**Understand it end to end.** Framework knowledge has a short half-life;
-fundamentals compound. I care more about knowing what sits underneath — how a
-request moves through an application, a syscall, a network, and a device.
+### 04 · VisionMitra — Assistive Navigation
+`React Native` `FastAPI` `YOLOv8` `MongoDB` `OSM/GTFS`
+**[Code](https://github.com/sanket-sonwane/VisionMitra)**
 
-**Build the working thing, not the demo path.** Tutorials stop at the happy
-path. I want the version that fails on bad input, loses the network, runs out
-of disk, and gets restarted. Reliability is where engineering actually lives.
+An accessibility-first mobility assistant for visually impaired users. Real-time obstacle awareness from YOLOv8 with temporal smoothing and risk levels, voice and haptic guidance, segmented journey planning (walk → transit → walk) over OpenStreetMap and public-transport stops, and an SOS flow that attaches location to emergency messages.
 
-**Measure it.** Running isn't the same as working. Before claiming an
-improvement, I try to define what "better" means — scheduling overhead,
-detection precision and recall, inference latency — and get an actual number.
+## Also shipped
 
-**Learn by shipping.** Most of what I understand came from building something
-that didn't work, reading the source, and debugging at 2 AM. Projects are my
-primary study material.
+| Project | What it does | Stack | |
+| --- | --- | --- | --- |
+| **ClassNode** | Real-time quiz and classroom platform, 100+ weekly users | React · TypeScript · Supabase | [Live](https://class-node-quiz.vercel.app) · [Code](https://github.com/sanket-sonwane/ClassNode-Quiz) |
+| **QAForge** | Multi-agent code audit console: API mapping, adversarial probes, narrative reports | LangGraph · FastAPI · Next.js 15 | [Code](https://github.com/sanket-sonwane/QA-Agent-) |
+| **LexiGraph** | Legal-document review that cites or abstains, with evidence tiers | pgvector · FastAPI · Docker | [Code](https://github.com/sanket-sonwane/LexiGraph) |
+| **Madhavbaug v2** | Clinic management with WhatsApp engagement and rule-based clinical alerts | FastAPI · Celery · PostgreSQL | [Code](https://github.com/sanket-sonwane/madhavbaug-v2) |
+| **NemotronGuard** | Real-time SDN attack detection with Nemotron incident explanations | Ryu · Mininet · Nemotron | [Code](https://github.com/sanket-sonwane/NVIDIA-Nemotron-3-Contest) |
+| **SŌL Café** | Scroll-driven café site where the light advances through one day | Next.js · TypeScript | [Live](https://sol-cafe-phi.vercel.app) · [Code](https://github.com/sanket-sonwane/SOL-cafe) |
 
----
+## Experience & research
 
-## Featured Projects
+- **EPIC Technology Research** — *Agentic AI Engineer Intern* (May – Jul 2026). Built the Municipal Asset Intelligence Copilot: intent-aware query routing, hybrid RAG over PostgreSQL/pgvector, and on-prem LLM orchestration across millions of asset records.
+- **ARAI — Automotive Research Association of India** — *Python Developer Intern* (Dec 2025 – Feb 2026). Automated the ZEISS INSPECT photogrammetry workflow — marker association, validation and quality checks. **10 hours → 10 seconds** per run, a 99.94% reduction.
+- **COEP Tech** — *Research Intern, Network Security & 5G* (May – Jul 2025). SDN rogue-node detection for 5G MEC in Mininet/Ryu: **98% accuracy, <3% CPU, <50 ms delay**. Paper under review at **AEUE (Q2)**.
+- **NVIDIA Nemotron Workshop** — presented the AI-powered network-security work to NVIDIA engineers and industry teams.
 
-A curated set rather than a complete list — these cover the widest range of
-what I've built so far.
+## Stack
 
-### Learning to Defer — Context-Aware CPU Scheduling
+- **Languages** — Python · TypeScript · JavaScript · Java · C++ · SQL
+- **AI / LLM** — LangGraph · LlamaIndex · RAG · hybrid retrieval · pgvector · Hugging Face · LoRA/QLoRA · YOLOv8
+- **Backend** — FastAPI · Node.js · PostgreSQL · MongoDB · Redis · Supabase
+- **Systems & infra** — Linux · eBPF/libbpf · Docker · Kubernetes · AWS · CI/CD
 
-*Research · Linux · Operating Systems · Machine Learning · Systems*
+## Now
 
-**Problem.** Stock schedulers decide what runs next from queue position and run
-state, with very little insight into what a process is actually doing.
-
-**What I built.** A scheduling experiment that treats *when not to run
-something* as the interesting decision. Lightweight context signals — process
-behaviour, memory and I/O profile, recent execution history — feed a small
-model or rule set that decides whether a process should be deferred. Evaluated
-against a baseline on throughput, latency, and decision overhead, because a
-smarter scheduler that costs more than it saves isn't worth anything.
-
-`[Project Link]` · `[Paper]`
-
-### Lightweight Trust-Based Rogue Node Detection in MEC
-
-*SDN · Network Security · Python*
-
-**Problem.** Multi-access Edge Computing assumes the edge is cooperative. One
-rogue node can misreport, hijack traffic, or quietly degrade service for
-everyone behind it.
-
-**What I built.** A Ryu-based controller that profiles edge host behaviour and
-assigns trust scores from observed flow records, flagging nodes that deviate
-from their established baseline. State is persisted to MongoDB so behaviour is
-tracked over time rather than judged from a single snapshot.
-
-`Python` · `Ryu` · `OpenFlow` · `Mininet` · `Open vSwitch` · `MongoDB`
-`[Project Link]`
-
-### AI-Powered Network Attack Detection
-
-*SDN · Network Security · LLMs · Python*
-
-**Problem.** Raw network alerts are noisy, and a rule engine on its own hands an
-operator a list with no explanation attached.
-
-**What I built.** A pipeline that pulls telemetry from the SDN layer, extracts
-flow and topology features, and uses an LLM reasoning layer (Nemotron) to
-correlate alerts into a small number of plausible incidents with reasoning
-attached. The model interprets and explains — it isn't the only detector, and
-keeping that separation deliberate is what makes the system trustworthy.
-
-`SDN` · `Nemotron` · `Python` · `Network Security`
-`[Project Link]` · `[Paper]`
-
-### VisionMitra — Assistive Navigation
-
-*Geospatial · Algorithms · Python*
-
-**Problem.** Navigation assistance that still works when you have no signal.
-
-**What I built.** Routing and stop lookup built entirely from offline
-OpenStreetMap and GTFS data. KD-trees handle nearest-neighbour queries over the
-map graph, A* handles routing. No API keys, no per-request cost, no dead zones.
-
-`Python` · `OSM` · `GTFS` · `KDTree` · `A*`
-`[Project Link]` · `[Demo]`
-
-### Photogrammetry Automation
-
-*Computer Vision · Automation · Embedded*
-
-**Problem.** Dimensional inspection is still largely manual, and manual
-measurement doesn't scale or repeat.
-
-**What I built.** An automated capture-to-measurement pipeline: remote camera
-control on a Canon EOS body, an Arduino-driven rotary stage for consistent
-angles, scripted capture sequencing, then image processing to extract
-dimensions. The real problem is calibration and repeatability — making the
-numbers trustworthy, not just computable.
-
-`Python` · `Computer Vision` · `Canon EOS` · `Arduino` · `Automation`
-`[Project Link]`
-
-### ClassNode — Student Management Platform
-
-*Backend · Full-Stack · Databases*
-
-**Problem.** Attendance, quizzes, and results end up scattered across
-spreadsheets and inconsistent records.
-
-**What I built.** A Django + React/TypeScript platform covering authentication
-and role-based access, attendance, quizzes, and dashboards over PostgreSQL,
-with Supabase providing auth and managed Postgres.
-
-`Django` · `React` · `TypeScript` · `PostgreSQL` · `Supabase`
-`[Project Link]` · `[Demo]`
-
-### Autonomous Commerce Agent
-
-*Agents · LLMs · Payment Systems · APIs*
-
-**Problem.** Agentic systems fail unpredictably when they're also handling
-money.
-
-**What I built.** Separate buyer and merchant agents negotiating over a shared
-API, with a deterministic policy layer underneath enforcing the rules — the
-model proposes, the service layer decides. Inventory reservation is
-concurrency-safe and releases correctly on failure, and Razorpay handles the
-payment leg. Keeping probabilistic output away from irreversible state changes
-was the central design decision, not an afterthought.
-
-`LLMs` · `Agents` · `APIs` · `Razorpay` · `Payment Systems`
-`[Project Link]`
-
-### Smart Food Stall
-
-*IoT · Computer Vision · Mobile · Backend*
-
-**Problem.** Small vendors track sales and stock by hand, and lose money to both
-bad records and spoilage.
-
-**What I built.** A Flutter app backed by Node.js that records transactions and
-tracks stock close to real time. YOLO handles vision-based item recognition,
-and Bluetooth links the software side to on-site hardware — a full loop from
-camera to backend to the owner's phone.
-
-`Flutter` · `Node.js` · `YOLO` · `Bluetooth` · `IoT`
-`[Project Link]`
-
----
-
-## Technology Stack
-
-Grouped by role rather than listed flat, because context makes a tool list
-actually readable.
-
-**Languages** — Python · C/C++ · JavaScript · TypeScript · SQL
-
-**AI/ML** — PyTorch · scikit-learn · Transformers · LLMs · RAG · Computer Vision
-
-**Backend** — Django · Node.js · REST APIs
-
-**Systems** — Linux · Operating Systems · Networking · Docker
-
-**Security** — Ryu · OpenFlow · Mininet · Network Security
-
-**Embedded / IoT** — Arduino · Sensors · Hardware Interfaces
-
-**Databases / Infrastructure** — PostgreSQL · SQLite · MongoDB · Vector
-Databases · Docker
-
----
-
-## Research & Engineering Interests
-
-Areas I'm actively exploring. Not claims of expertise — just where my curiosity
-is currently pointed.
-
-- **Intelligent systems** — how much decision-making a system can delegate to a
-  model before it stops being predictable or debuggable.
-- **AI for systems** — putting learned models inside OS and network decision
-  loops without giving up determinism.
-- **Operating systems & systems engineering** — scheduling, memory behaviour,
-  and reading kernel source to find out why something is actually fast.
-- **Cybersecurity & network security** — trust, anomaly detection, and moving
-  from dashboards toward enforcement.
-- **Agentic systems** — where LLM agents genuinely belong, and where they
-  emphatically do not, especially around irreversible actions.
-- **Embedded & IoT** — reconciling constrained devices with software that
-  assumes a reliable network.
-- **Computer vision** — going past classification into measurement.
-- **Human-centered intelligent systems** — assistive technology, and honestly
-  evaluating whether the system helps the person using it.
-
----
-
-## Currently Learning
-
-Active gaps, currently in progress:
-
-- **Linux internals & kernel development** — reading and writing real code
-  against the kernel, not just running commands.
-- **Data structures & algorithms** — closing the fundamentals gap properly.
-- **Systems programming** — C/C++ and memory management past the coursework
-  version.
-- **AWS & cloud engineering** — deploying and operating what I've built instead
-  of only running it locally.
-- **Docker & deployment** — reproducible environments, CI, and actually shipping.
-- **Open-source development** — reading and contributing to codebases I didn't
-  write.
-
----
+- Reading Linux kernel source and writing eBPF beyond the observation layer.
+- Taking the Learning-to-Defer measurement layer toward a real RUN/DEFER decision.
+- Going deeper on retrieval quality and evaluation — measuring RAG, not just shipping it.
 
 ## Connect
 
-Happy to talk about a project, a role, or anything on this page that looks worth
-discussing.
-
 - **GitHub** — [@sanket-sonwane](https://github.com/sanket-sonwane)
-- **LinkedIn** — [in/sanket--sonwane](#)
-- **Email** — [sanketsonwane512@gmail.com](#)
-- **Portfolio** — [https://sanket--sonwane.verce.app](#)
-- **Research / Publications** — [](#)
+- **LinkedIn** — [in/sanket--sonwane](https://www.linkedin.com/in/sanket--sonwane)
+- **Email** — [sanketsonwane512@gmail.com](mailto:sanketsonwane512@gmail.com)
+- **Portfolio** — [sanket--sonwane.vercel.app](https://sanket--sonwane.vercel.app)
