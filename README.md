@@ -12,7 +12,10 @@ Final-year Computer Engineering at SPPU, Pune. Three internships across applied 
   <a href="https://sanket--sonwane.vercel.app"><img src="assets/card-sara.svg" width="49%" alt="Sara — live demo: real-time browser voice agent you can interrupt mid-sentence; generation-scoped cancellation kills stale tokens, tool results and audio"></a>
   <a href="https://classnode.vercel.app"><img src="assets/card-classnode.svg" width="49%" alt="ClassNode — live demo: real-time multiplayer quizzes, live analytics and scheduled assessments for classrooms, 100+ weekly users"></a>
 </p>
-<p align="center"><sub>Source: <a href="https://github.com/sanket-sonwane/madhavbaug-v2">Madhavbaug</a> · <a href="https://github.com/sanket-sonwane/agentic-commerce-gateway">Agentic Commerce Gateway</a> · <a href="https://github.com/sanket-sonwane/Sara-Portfolio-Voice-Agent">Sara</a> · <a href="https://github.com/sanket-sonwane/ClassNode-Quiz">ClassNode</a></sub></p>
+<p align="center">
+  <a href="https://qaforge-jet.vercel.app/"><img src="assets/card-qaforge.svg" width="49%" alt="QAForge — live demo: AI-native software quality control plane; five LangGraph agents map API surfaces, execute runtime probes and synthesize decision-ready audit findings with suggested fixes"></a>
+</p>
+<p align="center"><sub>Source: <a href="https://github.com/sanket-sonwane/madhavbaug-v2">Madhavbaug</a> · <a href="https://github.com/sanket-sonwane/agentic-commerce-gateway">Agentic Commerce Gateway</a> · <a href="https://github.com/sanket-sonwane/Sara-Portfolio-Voice-Agent">Sara</a> · <a href="https://github.com/sanket-sonwane/ClassNode-Quiz">ClassNode</a> · <a href="https://github.com/sanket-sonwane/QA-Agent-">QAForge</a></sub></p>
 
 ## Also shipped
 
@@ -20,7 +23,6 @@ Final-year Computer Engineering at SPPU, Pune. Three internships across applied 
 | --- | --- | --- | --- |
 | **Learning to Defer** | Measurement layer for context-aware CPU scheduling — eBPF scheduler events, PSI series, Parquet windows | Python · eBPF · libbpf · Parquet | [Code](https://github.com/sanket-sonwane/Learning-to-Defer-Module-1) |
 | **VisionMitra** | Assistive navigation for visually impaired users — YOLOv8 obstacle awareness, OSM/GTFS journey planning, SOS | React Native · FastAPI · YOLOv8 · MongoDB | [Code](https://github.com/sanket-sonwane/VisionMitra) |
-| **QAForge** | Multi-agent code audit console: API mapping, adversarial probes, narrative reports | LangGraph · FastAPI · Next.js 15 | [Code](https://github.com/sanket-sonwane/QA-Agent-) |
 | **LexiGraph** | Legal-document review that cites or abstains, with evidence tiers | pgvector · FastAPI · Docker | [Code](https://github.com/sanket-sonwane/LexiGraph) |
 | **NemotronGuard** | Real-time SDN attack detection with Nemotron incident explanations | Ryu · Mininet · Nemotron | [Code](https://github.com/sanket-sonwane/NVIDIA-Nemotron-3-Contest) |
 | **SŌL Café** | Scroll-driven café site where the light advances through one day | Next.js · TypeScript | [Live](https://sol-cafe-phi.vercel.app) · [Code](https://github.com/sanket-sonwane/SOL-cafe) |
