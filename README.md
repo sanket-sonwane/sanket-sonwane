@@ -2,7 +2,7 @@
 
 Final-year Computer Engineering at SPPU, Pune. Three internships across applied AI research, industrial automation and 5G network security. Most of what I build sits where a probabilistic model meets state it isn't allowed to corrupt — which is why the work below is careful about who decides.
 
-## Selected work
+<p><img src="assets/hud-selected-work.svg" width="100%" alt="Selected work"></p>
 
 <p align="center">
   <a href="https://madhavbaugg.vercel.app"><img src="assets/card-madhavbaug.svg" width="49%" alt="Madhavbaug — live demo: clinic management platform with WhatsApp patient engagement, AI-assisted monitoring, rule-based clinical alerts and treatment-level profitability analysis"></a>
@@ -17,7 +17,7 @@ Final-year Computer Engineering at SPPU, Pune. Three internships across applied 
 </p>
 <p align="center"><sub>Source: <a href="https://github.com/sanket-sonwane/madhavbaug-v2">Madhavbaug</a> · <a href="https://github.com/sanket-sonwane/agentic-commerce-gateway">Agentic Commerce Gateway</a> · <a href="https://github.com/sanket-sonwane/Sara-Portfolio-Voice-Agent">Sara</a> · <a href="https://github.com/sanket-sonwane/ClassNode-Quiz">ClassNode</a> · <a href="https://github.com/sanket-sonwane/QA-Agent-">QAForge</a></sub></p>
 
-## Also shipped
+<p><img src="assets/hud-also-shipped.svg" width="100%" alt="Also shipped"></p>
 
 | Project | What it does | Stack | |
 | --- | --- | --- | --- |
@@ -27,27 +27,27 @@ Final-year Computer Engineering at SPPU, Pune. Three internships across applied 
 | **NemotronGuard** | Real-time SDN attack detection with Nemotron incident explanations | Ryu · Mininet · Nemotron | [Code](https://github.com/sanket-sonwane/NVIDIA-Nemotron-3-Contest) |
 | **SŌL Café** | Scroll-driven café site where the light advances through one day | Next.js · TypeScript | [Live](https://sol-cafe-phi.vercel.app) · [Code](https://github.com/sanket-sonwane/SOL-cafe) |
 
-## Experience & research
+<p><img src="assets/hud-experience.svg" width="100%" alt="Experience &amp; research"></p>
 
 - **EPIC Technology Research** — *Agentic AI Engineer Intern* (May – Jul 2026). Built the Municipal Asset Intelligence Copilot: intent-aware query routing, hybrid RAG over PostgreSQL/pgvector, and on-prem LLM orchestration across millions of asset records.
 - **ARAI — Automotive Research Association of India** — *Python Developer Intern* (Dec 2025 – Feb 2026). Automated the ZEISS INSPECT photogrammetry workflow — marker association, validation and quality checks. **10 hours → 10 seconds** per run, a 99.94% reduction.
 - **COEP Tech** — *Research Intern, Network Security & 5G* (May – Jul 2025). SDN rogue-node detection for 5G MEC in Mininet/Ryu: **98% accuracy, <3% CPU, <50 ms delay**. Paper under review at **Wireless Networks (Q2)**.
 - **NVIDIA Nemotron Workshop** — presented the AI-powered network-security work to NVIDIA engineers and industry teams.
 
-## Stack
+<p><img src="assets/hud-stack.svg" width="100%" alt="Stack"></p>
 
 - **Languages** — Python · TypeScript · JavaScript · Java · C++ · SQL
 - **AI / LLM** — LangGraph · LlamaIndex · RAG · hybrid retrieval · pgvector · Hugging Face · LoRA/QLoRA · YOLOv8
 - **Backend** — FastAPI · Node.js · PostgreSQL · MongoDB · Redis · Supabase
 - **Systems & infra** — Linux · eBPF/libbpf · Docker · Kubernetes · AWS · CI/CD
 
-## Now
+<p><img src="assets/hud-now.svg" width="100%" alt="Now"></p>
 
 - Reading Linux kernel source and writing eBPF beyond the observation layer.
 - Taking the Learning-to-Defer measurement layer toward a real RUN/DEFER decision.
 - Going deeper on retrieval quality and evaluation — measuring RAG, not just shipping it.
 
-## Connect
+<p><img src="assets/hud-connect.svg" width="100%" alt="Connect"></p>
 
 - **GitHub** — [@sanket-sonwane](https://github.com/sanket-sonwane)
 - **LinkedIn** — [in/sanket--sonwane](https://www.linkedin.com/in/sanket--sonwane)
