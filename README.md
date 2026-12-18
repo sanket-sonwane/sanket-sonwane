@@ -5,14 +5,14 @@ Final-year Computer Engineering at SPPU, Pune. Three internships across applied 
 ## Selected work
 
 <p align="center">
-  <a href="https://github.com/sanket-sonwane/madhavbaug-v2"><img src="assets/card-madhavbaug.svg" width="49%" alt="Madhavbaug — clinic management platform: WhatsApp patient engagement, AI-assisted monitoring, rule-based clinical alerts and treatment-level profitability analysis"></a>
+  <a href="https://madhavbaugg.vercel.app"><img src="assets/card-madhavbaug.svg" width="49%" alt="Madhavbaug — live demo: clinic management platform with WhatsApp patient engagement, AI-assisted monitoring, rule-based clinical alerts and treatment-level profitability analysis"></a>
   <a href="https://agentic-commerce-gatewayy.vercel.app"><img src="assets/card-acg.svg" width="49%" alt="Agentic Commerce Gateway — live demo: makes a normal merchant transactable by unknown AI buyers; the model reasons, deterministic policy moves the money"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/sanket-sonwane/Sara-Portfolio-Voice-Agent"><img src="assets/card-sara.svg" width="49%" alt="Sara — real-time browser voice agent you can interrupt mid-sentence; generation-scoped cancellation kills stale tokens, tool results and audio"></a>
-  <a href="https://class-node-quiz.vercel.app"><img src="assets/card-classnode.svg" width="49%" alt="ClassNode — live demo: real-time multiplayer quizzes, live analytics and scheduled assessments for classrooms, 100+ weekly users"></a>
+  <a href="https://sanket--sonwane.vercel.app"><img src="assets/card-sara.svg" width="49%" alt="Sara — live demo: real-time browser voice agent you can interrupt mid-sentence; generation-scoped cancellation kills stale tokens, tool results and audio"></a>
+  <a href="https://classnode.vercel.app"><img src="assets/card-classnode.svg" width="49%" alt="ClassNode — live demo: real-time multiplayer quizzes, live analytics and scheduled assessments for classrooms, 100+ weekly users"></a>
 </p>
-<p align="center"><sub>Source: <a href="https://github.com/sanket-sonwane/agentic-commerce-gateway">Agentic Commerce Gateway</a> · <a href="https://github.com/sanket-sonwane/ClassNode-Quiz">ClassNode</a></sub></p>
+<p align="center"><sub>Source: <a href="https://github.com/sanket-sonwane/madhavbaug-v2">Madhavbaug</a> · <a href="https://github.com/sanket-sonwane/agentic-commerce-gateway">Agentic Commerce Gateway</a> · <a href="https://github.com/sanket-sonwane/Sara-Portfolio-Voice-Agent">Sara</a> · <a href="https://github.com/sanket-sonwane/ClassNode-Quiz">ClassNode</a></sub></p>
 
 ## Also shipped
 
