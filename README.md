@@ -31,7 +31,7 @@ Final-year Computer Engineering at SPPU, Pune. Three internships across applied 
 
 - **EPIC Technology Research** — *Agentic AI Engineer Intern* (May – Jul 2026). Built the Municipal Asset Intelligence Copilot: intent-aware query routing, hybrid RAG over PostgreSQL/pgvector, and on-prem LLM orchestration across millions of asset records.
 - **ARAI — Automotive Research Association of India** — *Python Developer Intern* (Dec 2025 – Feb 2026). Automated the ZEISS INSPECT photogrammetry workflow — marker association, validation and quality checks. **10 hours → 10 seconds** per run, a 99.94% reduction.
-- **COEP Tech** — *Research Intern, Network Security & 5G* (May – Jul 2025). SDN rogue-node detection for 5G MEC in Mininet/Ryu: **98% accuracy, <3% CPU, <50 ms delay**. Paper under review at **AEUE (Q2)**.
+- **COEP Tech** — *Research Intern, Network Security & 5G* (May – Jul 2025). SDN rogue-node detection for 5G MEC in Mininet/Ryu: **98% accuracy, <3% CPU, <50 ms delay**. Paper under review at **Wireless Networks (Q2)**.
 - **NVIDIA Nemotron Workshop** — presented the AI-powered network-security work to NVIDIA engineers and industry teams.
 
 ## Stack
