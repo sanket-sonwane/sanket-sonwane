@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="64" viewBox="0 0 1080 64" role="img" aria-labelledby="t">
+<title id="t">Now — section header</title>
+<defs>
+  <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0.6">
+    <stop offset="0" stop-color="#14161C"/>
+    <stop offset="0.55" stop-color="#0D0E12"/>
+    <stop offset="1" stop-color="#090A0D"/>
+  </linearGradient>
+  <linearGradient id="tab" x1="0" y1="0" x2="0.3" y2="1">
+    <stop offset="0" stop-color="#FFE53A"/>
+    <stop offset="1" stop-color="#F2C700"/>
+  </linearGradient>
+  <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse">
+    <circle cx="1.2" cy="1.2" r="0.95" fill="#F5F1E6"/>
+  </pattern>
+  <clipPath id="clip"><path d="M0 0 H1030 L1058 64 H0 Z"/></clipPath>
+</defs>
+
+<!-- bar -->
+<path d="M0 0 H1030 L1058 64 H0 Z" fill="url(#bar)"/>
+<g clip-path="url(#clip)">
+  <rect x="0" y="0" width="1080" height="64" fill="url(#dots)" opacity="0.05"/>
+  <rect x="0" y="0" width="420" height="2" fill="#FDDA01" opacity="0.30"/>
+</g>
+<path d="M0 0 H1030 L1058 64 H0 Z" fill="none" stroke="#F5F1E6" stroke-opacity="0.12" stroke-width="1"/>
+
+<!-- index tab + slashes -->
+<path d="M0 0 H80 L64 64 H0 Z" fill="url(#tab)"/>
+<path d="M27.1 44.7Q23.7 44.7 21.9 42.9Q20 41 20 37.4V25.4Q20 21.6 21.8 19.6Q23.5 17.6 27.1 17.6Q30.7 17.6 32.4 19.6Q34.1 21.6 34.1 25.4V37.4Q34.1 41 32.3 42.9Q30.5 44.7 27.1 44.7ZM27.1 39.8Q27.7 39.8 28.1 39.3Q28.4 38.7 28.4 38V24.9Q28.4 23.9 28.2 23.2Q28 22.5 27.1 22.5Q26.2 22.5 26 23.2Q25.8 23.9 25.8 24.9V38Q25.8 38.7 26.1 39.3Q26.5 39.8 27.1 39.8Z M42.9 44.9Q39.8 44.9 37.9 43.4Q35.9 41.8 35.9 38.7V34.7H41.5V37Q41.5 37.7 41.6 38.4Q41.7 39.1 42 39.5Q42.3 39.9 42.9 39.9Q43.8 39.9 44 39.3Q44.3 38.7 44.3 37.8V32.6Q44.3 31.9 44.2 31.3Q44.2 30.7 43.9 30.2Q43.6 29.8 42.9 29.8Q41.4 29.8 41.4 32H36.5V17.8H49.2V22.8H41.6V26.6Q42 26.1 42.7 25.7Q43.3 25.4 44.2 25.4Q46.1 25.4 47.2 26.1Q48.3 26.8 49 28Q49.6 29.2 49.8 30.9Q50 32.5 50 34.4Q50 36.8 49.8 38.7Q49.5 40.7 48.8 42Q48.1 43.4 46.7 44.1Q45.2 44.9 42.9 44.9Z" fill="#0A0B0D"/>
+<path d="M89 0 H96 L80 64 H73 Z" fill="#FDDA01" opacity="0.9"/>
+<path d="M102 0 H106 L90 64 H86 Z" fill="#FDDA01" opacity="0.45"/>
+
+<!-- heading -->
+<path d="M123.4 45V14.1H129.7L132.6 28.9V14.1H138.6V45H132.5L129.4 29.5V45Z M150 45.3Q146.3 45.3 144.3 43Q142.4 40.8 142.4 36.6V21.9Q142.4 17.9 144.3 15.8Q146.2 13.8 150 13.8Q153.7 13.8 155.7 15.8Q157.6 17.9 157.6 21.9V36.6Q157.6 40.8 155.7 43Q153.7 45.3 150 45.3ZM150 39.6Q151.4 39.6 151.4 36.9V21.8Q151.4 19.5 150.1 19.5Q148.5 19.5 148.5 21.8V36.9Q148.5 38.3 148.9 39Q149.2 39.6 150 39.6Z M163.8 45 160.5 14.1H166.6L168.3 33.6L170 14.1H175.8L177.4 33.6L179.1 14.1H185.2L181.8 45H174.4L172.9 30.1L171.4 45Z" fill="#000" opacity="0.6" transform="translate(2 2.5)"/>
+<path d="M123.4 45V14.1H129.7L132.6 28.9V14.1H138.6V45H132.5L129.4 29.5V45Z M150 45.3Q146.3 45.3 144.3 43Q142.4 40.8 142.4 36.6V21.9Q142.4 17.9 144.3 15.8Q146.2 13.8 150 13.8Q153.7 13.8 155.7 15.8Q157.6 17.9 157.6 21.9V36.6Q157.6 40.8 155.7 43Q153.7 45.3 150 45.3ZM150 39.6Q151.4 39.6 151.4 36.9V21.8Q151.4 19.5 150.1 19.5Q148.5 19.5 148.5 21.8V36.9Q148.5 38.3 148.9 39Q149.2 39.6 150 39.6Z M163.8 45 160.5 14.1H166.6L168.3 33.6L170 14.1H175.8L177.4 33.6L179.1 14.1H185.2L181.8 45H174.4L172.9 30.1L171.4 45Z" fill="#F5F1E6"/>
+
+<!-- data strip + micro label -->
+<line x1="211.7" y1="32" x2="815.7" y2="32" stroke="#FDDA01" stroke-opacity="0.42" stroke-width="1.6" stroke-dasharray="7 6" stroke-linecap="round"/>
+<rect x="836.7" y="29" width="6" height="6" fill="#9BCB4B"/>
+<text x="853.7" y="37" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="2.2" fill="#9BCB4B">CURRENT OBJECTIVES</text>
+</svg>
