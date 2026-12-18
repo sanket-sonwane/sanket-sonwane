@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="400" viewBox="0 0 1080 400" role="img" aria-labelledby="t d">
 <title id="t">Sanket Sonwane — AI Engineer</title>
-<desc id="d">Sanket Sonwane, AI engineer in Pune. Agentic systems, Linux internals, and network security. Final-year Computer Engineering at SPPU, three internships, paper under review at AEUE.</desc>
+<desc id="d">Sanket Sonwane, AI engineer in Pune. Agentic systems, Linux internals, and network security. Final-year Computer Engineering at SPPU, three internships, paper under review at Wireless Networks.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="0.85" y2="1">
     <stop offset="0" stop-color="#0A0C11"/>
@@ -90,7 +90,7 @@
   </g>
   <g>
     <rect x="774.57" y="266" width="182.06" height="30" rx="15" fill="#14171F" stroke="#FDDA01" stroke-opacity="0.35"/>
-    <text x="865.60" y="286" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="0.6" fill="#FDDA01">AEUE Q2 · under review</text>
+    <text x="865.60" y="286" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="0.6" fill="#FDDA01">Wireless Networks Q2 · under review</text>
   </g>
 </g>
 </svg>
