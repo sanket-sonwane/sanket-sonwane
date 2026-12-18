@@ -2,43 +2,69 @@
 <title id="t">Madhavbaug — live demo: clinic management platform with WhatsApp patient engagement, AI-assisted monitoring, rule-based clinical alerts and treatment-level profitability analysis</title>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="0.9" y2="1">
-    <stop offset="0" stop-color="#0E121A"/>
-    <stop offset="0.6" stop-color="#0B0E14"/>
-    <stop offset="1" stop-color="#080A0F"/>
+    <stop offset="0" stop-color="#111215"/>
+    <stop offset="0.55" stop-color="#0B0C0F"/>
+    <stop offset="1" stop-color="#07080A"/>
   </linearGradient>
   <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-    <stop offset="0" stop-color="#FDDA01" stop-opacity="0.10"/>
+    <stop offset="0" stop-color="#FDDA01" stop-opacity="0.13"/>
     <stop offset="1" stop-color="#FDDA01" stop-opacity="0"/>
   </radialGradient>
-  <linearGradient id="pg" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#FDDA01" stop-opacity="0.16"/>
-    <stop offset="1" stop-color="#FDDA01" stop-opacity="0.06"/>
-  </linearGradient>
+  <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse">
+    <circle cx="1.2" cy="1.2" r="0.95" fill="#F5F1E6"/>
+  </pattern>
+  <clipPath id="panel"><path d="M19 1 H559 V317 L541 335 H1 V19 Z"/></clipPath>
 </defs>
 
-<rect x="0.5" y="0.5" width="559" height="335" rx="18" fill="url(#bg)" stroke="#FFFFFF" stroke-opacity="0.10"/>
-<circle cx="530" cy="10" r="190" fill="url(#glow)"/>
+<!-- panel -->
+<path d="M19 1 H559 V317 L541 335 H1 V19 Z" fill="#000" opacity="0.55" transform="translate(3 4)"/>
+<path d="M19 1 H559 V317 L541 335 H1 V19 Z" fill="url(#bg)"/>
+<g clip-path="url(#panel)">
+  <rect x="0" y="0" width="560" height="336" fill="url(#dots)" opacity="0.05"/>
+  <circle cx="520" cy="10" r="190" fill="url(#glow)"/>
+  <path d="M0 336 L560 214 V336 Z" fill="#000" opacity="0.22"/>
+</g>
+<path d="M19 1 H559 V317 L541 335 H1 V19 Z" fill="none" stroke="#FDDA01" stroke-opacity="0.55" stroke-width="1.6"/>
 
-<text x="30" y="56" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2.4" fill="#FDDA01">01</text>
+<!-- watermark -->
+<g transform="translate(466 152) scale(0.92)" fill="none" stroke="#F5F1E6" stroke-opacity="0.075" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-58 -42 H58 A14 14 0 0 1 72 -28 V18 A14 14 0 0 1 58 32 H-8 L-30 56 L-28 32 H-58 A14 14 0 0 1 -72 18 V-28 A14 14 0 0 1 -58 -42 Z"/><path d="M-46 -4 H-24 L-14 -26 L2 20 L14 -10 L22 -4 H46"/>
+</g>
 
-<rect x="477.91" y="37" width="52.09" height="24" rx="12" fill="url(#pg)" fill-opacity="1" stroke="#FDDA01" stroke-opacity="0.45"/>
-<text x="503.95" y="52.5" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#FDDA01">LIVE</text>
+<!-- mission tab -->
+<path d="M1 20 L20 1 H138 L129 29 H1 Z" fill="#FDDA01"/>
+<path d="M142 1 H146 L137 29 H133 Z" fill="#FDDA01" opacity="0.55"/>
+<path d="M149 1 H152 L143 29 H140 Z" fill="#FDDA01" opacity="0.30"/>
+<text x="18" y="20.6" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="800" letter-spacing="1.6" fill="#0A0B0D">MISSION 01</text>
 
-<text x="30" y="116" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="0.2" fill="#FFFFFF">Madhavbaug</text>
+<!-- status pill -->
+<path d="M458.69 17 H523.00 L530.00 24 V43 H458.69 Z" fill="#8CB63C" fill-opacity="0.13" stroke="#8CB63C" stroke-opacity="0.8" stroke-width="1.2"/>
+<circle cx="471.69" cy="30.0" r="2.8" fill="#9BCB4B"/>
+<text x="480.69" y="34.3" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.2" fill="#9BCB4B">LIVE</text>
 
-  <text x="30" y="154" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#A2ACBA">Clinic management over WhatsApp — patient engagement,</text>
-  <text x="30" y="178" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#A2ACBA">AI-assisted monitoring, clinical alerts, treatment profitability.</text>
+<!-- title -->
+<path d="M31.4 104V71.3H41.4L44.1 91.3L46.9 71.3H56.9V104H50.9V80.5L47.2 104H41.3L37.3 80.5V104Z M65.5 104.3Q63.1 104.3 61.9 103.2Q60.7 102.1 60.3 100.3Q59.8 98.4 59.8 96Q59.8 93.5 60.3 91.9Q60.8 90.2 62 89.2Q63.2 88.2 65.4 87.4L69.5 86V83.2Q69.5 80.9 68 80.9Q66.7 80.9 66.7 82.7V84.4H60.2Q60.2 84.3 60.2 84Q60.2 83.8 60.2 83.5Q60.2 79.3 62.2 77.6Q64.1 75.9 68.4 75.9Q70.6 75.9 72.4 76.7Q74.1 77.4 75.2 79Q76.2 80.5 76.2 82.8V104H69.6V100.7Q69.1 102.4 68 103.4Q66.9 104.3 65.5 104.3ZM68.1 99.1Q68.9 99.1 69.2 98.5Q69.5 97.8 69.5 97V89.2Q68.1 89.8 67.3 90.6Q66.6 91.5 66.6 93.1V96.7Q66.6 99.1 68.1 99.1Z M84.9 104.3Q83 104.3 81.9 103.6Q80.7 102.9 80.2 101.6Q79.6 100.4 79.4 98.7Q79.3 97.1 79.3 95.1V83.1Q79.3 79.8 80.4 77.9Q81.6 75.9 84.3 75.9Q86.3 75.9 87.4 76.7Q88.5 77.6 89.1 79.1V71.3H95.8V104H89.1V101Q88.5 102.6 87.6 103.4Q86.7 104.3 84.9 104.3ZM87.5 99.1Q88.4 99.1 88.7 98.3Q89.1 97.6 89.1 95.6V83.9Q89.1 82.9 88.8 82Q88.5 81 87.5 81Q86.4 81 86.2 81.9Q85.9 82.8 85.9 83.9V95.6Q85.9 99.1 87.5 99.1Z M99.1 104V71.3H105.9V78.9Q106.4 77.4 107.6 76.6Q108.7 75.9 110.2 75.9Q113.1 75.9 114.4 77.7Q115.7 79.5 115.7 82.6V104H109V83Q109 82.1 108.6 81.5Q108.2 80.9 107.4 80.9Q106.7 80.9 106.3 81.5Q105.9 82.1 105.9 82.9V104Z M124.1 104.3Q121.7 104.3 120.5 103.2Q119.3 102.1 118.9 100.3Q118.4 98.4 118.4 96Q118.4 93.5 118.9 91.9Q119.4 90.2 120.6 89.2Q121.8 88.2 124 87.4L128.1 86V83.2Q128.1 80.9 126.6 80.9Q125.3 80.9 125.3 82.7V84.4H118.8Q118.8 84.3 118.8 84Q118.8 83.8 118.8 83.5Q118.8 79.3 120.8 77.6Q122.7 75.9 127 75.9Q129.2 75.9 131 76.7Q132.7 77.4 133.8 79Q134.8 80.5 134.8 82.8V104H128.2V100.7Q127.7 102.4 126.6 103.4Q125.5 104.3 124.1 104.3ZM126.7 99.1Q127.5 99.1 127.8 98.5Q128.1 97.8 128.1 97V89.2Q126.7 89.8 125.9 90.6Q125.2 91.5 125.2 93.1V96.7Q125.2 99.1 126.7 99.1Z M141.6 104 137.1 76.2H143.8L145.4 94.8L147.2 76.2H153.8L149.3 104Z M167.4 104.3Q165.8 104.3 164.7 103.5Q163.7 102.7 163.1 101V104H156.3V71.3H163.1V79.1Q163.7 77.6 164.8 76.7Q165.9 75.9 167.9 75.9Q170.6 75.9 171.8 77.9Q172.9 79.8 172.9 83.1V96.7Q172.9 98.9 172.3 100.6Q171.7 102.3 170.5 103.3Q169.3 104.3 167.4 104.3ZM164.6 99.1Q165.7 99.1 165.9 98.1Q166.1 97 166.1 95.5V84.6Q166.1 83.1 165.9 82.1Q165.7 81 164.7 81Q163.6 81 163.3 82.1Q163.1 83.1 163.1 84.6V95.5Q163.1 97 163.3 98.1Q163.6 99.1 164.6 99.1Z M181.1 104.3Q178.8 104.3 177.6 103.2Q176.3 102.1 175.9 100.3Q175.5 98.4 175.5 96Q175.5 93.5 176 91.9Q176.5 90.2 177.7 89.2Q178.9 88.2 181 87.4L185.1 86V83.2Q185.1 80.9 183.7 80.9Q182.3 80.9 182.3 82.7V84.4H175.9Q175.9 84.3 175.9 84Q175.9 83.8 175.9 83.5Q175.9 79.3 177.8 77.6Q179.8 75.9 184 75.9Q186.3 75.9 188 76.7Q189.8 77.4 190.8 79Q191.8 80.5 191.8 82.8V104H185.2V100.7Q184.7 102.4 183.6 103.4Q182.5 104.3 181.1 104.3ZM183.7 99.1Q184.5 99.1 184.8 98.5Q185.1 97.8 185.1 97V89.2Q183.7 89.8 183 90.6Q182.2 91.5 182.2 93.1V96.7Q182.2 99.1 183.7 99.1Z M200.5 104.3Q198.2 104.3 197.1 103.4Q195.9 102.4 195.4 100.8Q195 99.1 195 96.9V76.2H201.7V96.1Q201.7 97.8 202 98.4Q202.2 99.1 203.2 99.1Q204.2 99.1 204.5 98.2Q204.8 97.2 204.8 95.8V76.2H211.4V104H204.7V101Q204.1 102.6 203.2 103.5Q202.4 104.3 200.5 104.3Z M222.3 108.8Q220.3 108.8 218.9 108.6Q217.6 108.4 216.5 107.9Q215.4 107.4 214.3 106.5L216.5 102.7Q219 104.1 221.4 104.1Q223 104.1 223.8 103.1Q224.5 102.1 224.5 100.5V97.7Q223.7 100.6 220.3 100.6Q218.3 100.6 217.1 99.6Q215.9 98.7 215.3 97.1Q214.7 95.5 214.7 93.5V83.5Q214.7 81.2 215.2 79.5Q215.7 77.8 216.9 76.8Q218.1 75.9 220.3 75.9Q222.1 75.9 223.2 76.8Q224.2 77.7 224.5 79.3V76.2H231.3V100Q231.3 104.8 229.1 106.8Q226.9 108.8 222.3 108.8ZM223 95.6Q224.5 95.6 224.5 92.8V83.3Q224.5 82.5 224.1 81.7Q223.7 80.9 222.9 80.9Q221.9 80.9 221.7 81.7Q221.5 82.4 221.5 83.3V92.8Q221.5 93.8 221.7 94.7Q222 95.6 223 95.6Z" fill="#000" opacity="0.6" transform="translate(2.5 3)"/>
+<path d="M31.4 104V71.3H41.4L44.1 91.3L46.9 71.3H56.9V104H50.9V80.5L47.2 104H41.3L37.3 80.5V104Z M65.5 104.3Q63.1 104.3 61.9 103.2Q60.7 102.1 60.3 100.3Q59.8 98.4 59.8 96Q59.8 93.5 60.3 91.9Q60.8 90.2 62 89.2Q63.2 88.2 65.4 87.4L69.5 86V83.2Q69.5 80.9 68 80.9Q66.7 80.9 66.7 82.7V84.4H60.2Q60.2 84.3 60.2 84Q60.2 83.8 60.2 83.5Q60.2 79.3 62.2 77.6Q64.1 75.9 68.4 75.9Q70.6 75.9 72.4 76.7Q74.1 77.4 75.2 79Q76.2 80.5 76.2 82.8V104H69.6V100.7Q69.1 102.4 68 103.4Q66.9 104.3 65.5 104.3ZM68.1 99.1Q68.9 99.1 69.2 98.5Q69.5 97.8 69.5 97V89.2Q68.1 89.8 67.3 90.6Q66.6 91.5 66.6 93.1V96.7Q66.6 99.1 68.1 99.1Z M84.9 104.3Q83 104.3 81.9 103.6Q80.7 102.9 80.2 101.6Q79.6 100.4 79.4 98.7Q79.3 97.1 79.3 95.1V83.1Q79.3 79.8 80.4 77.9Q81.6 75.9 84.3 75.9Q86.3 75.9 87.4 76.7Q88.5 77.6 89.1 79.1V71.3H95.8V104H89.1V101Q88.5 102.6 87.6 103.4Q86.7 104.3 84.9 104.3ZM87.5 99.1Q88.4 99.1 88.7 98.3Q89.1 97.6 89.1 95.6V83.9Q89.1 82.9 88.8 82Q88.5 81 87.5 81Q86.4 81 86.2 81.9Q85.9 82.8 85.9 83.9V95.6Q85.9 99.1 87.5 99.1Z M99.1 104V71.3H105.9V78.9Q106.4 77.4 107.6 76.6Q108.7 75.9 110.2 75.9Q113.1 75.9 114.4 77.7Q115.7 79.5 115.7 82.6V104H109V83Q109 82.1 108.6 81.5Q108.2 80.9 107.4 80.9Q106.7 80.9 106.3 81.5Q105.9 82.1 105.9 82.9V104Z M124.1 104.3Q121.7 104.3 120.5 103.2Q119.3 102.1 118.9 100.3Q118.4 98.4 118.4 96Q118.4 93.5 118.9 91.9Q119.4 90.2 120.6 89.2Q121.8 88.2 124 87.4L128.1 86V83.2Q128.1 80.9 126.6 80.9Q125.3 80.9 125.3 82.7V84.4H118.8Q118.8 84.3 118.8 84Q118.8 83.8 118.8 83.5Q118.8 79.3 120.8 77.6Q122.7 75.9 127 75.9Q129.2 75.9 131 76.7Q132.7 77.4 133.8 79Q134.8 80.5 134.8 82.8V104H128.2V100.7Q127.7 102.4 126.6 103.4Q125.5 104.3 124.1 104.3ZM126.7 99.1Q127.5 99.1 127.8 98.5Q128.1 97.8 128.1 97V89.2Q126.7 89.8 125.9 90.6Q125.2 91.5 125.2 93.1V96.7Q125.2 99.1 126.7 99.1Z M141.6 104 137.1 76.2H143.8L145.4 94.8L147.2 76.2H153.8L149.3 104Z M167.4 104.3Q165.8 104.3 164.7 103.5Q163.7 102.7 163.1 101V104H156.3V71.3H163.1V79.1Q163.7 77.6 164.8 76.7Q165.9 75.9 167.9 75.9Q170.6 75.9 171.8 77.9Q172.9 79.8 172.9 83.1V96.7Q172.9 98.9 172.3 100.6Q171.7 102.3 170.5 103.3Q169.3 104.3 167.4 104.3ZM164.6 99.1Q165.7 99.1 165.9 98.1Q166.1 97 166.1 95.5V84.6Q166.1 83.1 165.9 82.1Q165.7 81 164.7 81Q163.6 81 163.3 82.1Q163.1 83.1 163.1 84.6V95.5Q163.1 97 163.3 98.1Q163.6 99.1 164.6 99.1Z M181.1 104.3Q178.8 104.3 177.6 103.2Q176.3 102.1 175.9 100.3Q175.5 98.4 175.5 96Q175.5 93.5 176 91.9Q176.5 90.2 177.7 89.2Q178.9 88.2 181 87.4L185.1 86V83.2Q185.1 80.9 183.7 80.9Q182.3 80.9 182.3 82.7V84.4H175.9Q175.9 84.3 175.9 84Q175.9 83.8 175.9 83.5Q175.9 79.3 177.8 77.6Q179.8 75.9 184 75.9Q186.3 75.9 188 76.7Q189.8 77.4 190.8 79Q191.8 80.5 191.8 82.8V104H185.2V100.7Q184.7 102.4 183.6 103.4Q182.5 104.3 181.1 104.3ZM183.7 99.1Q184.5 99.1 184.8 98.5Q185.1 97.8 185.1 97V89.2Q183.7 89.8 183 90.6Q182.2 91.5 182.2 93.1V96.7Q182.2 99.1 183.7 99.1Z M200.5 104.3Q198.2 104.3 197.1 103.4Q195.9 102.4 195.4 100.8Q195 99.1 195 96.9V76.2H201.7V96.1Q201.7 97.8 202 98.4Q202.2 99.1 203.2 99.1Q204.2 99.1 204.5 98.2Q204.8 97.2 204.8 95.8V76.2H211.4V104H204.7V101Q204.1 102.6 203.2 103.5Q202.4 104.3 200.5 104.3Z M222.3 108.8Q220.3 108.8 218.9 108.6Q217.6 108.4 216.5 107.9Q215.4 107.4 214.3 106.5L216.5 102.7Q219 104.1 221.4 104.1Q223 104.1 223.8 103.1Q224.5 102.1 224.5 100.5V97.7Q223.7 100.6 220.3 100.6Q218.3 100.6 217.1 99.6Q215.9 98.7 215.3 97.1Q214.7 95.5 214.7 93.5V83.5Q214.7 81.2 215.2 79.5Q215.7 77.8 216.9 76.8Q218.1 75.9 220.3 75.9Q222.1 75.9 223.2 76.8Q224.2 77.7 224.5 79.3V76.2H231.3V100Q231.3 104.8 229.1 106.8Q226.9 108.8 222.3 108.8ZM223 95.6Q224.5 95.6 224.5 92.8V83.3Q224.5 82.5 224.1 81.7Q223.7 80.9 222.9 80.9Q221.9 80.9 221.7 81.7Q221.5 82.4 221.5 83.3V92.8Q221.5 93.8 221.7 94.7Q222 95.6 223 95.6Z" fill="#F5F1E6"/>
 
-    <rect x="30.00" y="224" width="64.41" height="26" rx="13" fill="#14171F" stroke="#FFFFFF" stroke-opacity="0.12"/>
-    <text x="62.20" y="241.5" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.3" fill="#C9D2DD">FastAPI</text>
-    <rect x="102.41" y="224" width="58.73" height="26" rx="13" fill="#14171F" stroke="#FFFFFF" stroke-opacity="0.12"/>
-    <text x="131.78" y="241.5" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.3" fill="#C9D2DD">Celery</text>
-    <rect x="169.14" y="224" width="87.02" height="26" rx="13" fill="#14171F" stroke="#FFFFFF" stroke-opacity="0.12"/>
-    <text x="212.65" y="241.5" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.3" fill="#C9D2DD">PostgreSQL</text>
-    <rect x="264.16" y="224" width="54.03" height="26" rx="13" fill="#14171F" stroke="#FFFFFF" stroke-opacity="0.12"/>
-    <text x="291.17" y="241.5" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.3" fill="#C9D2DD">React</text>
+<!-- description -->
+  <text x="30" y="140" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="400" letter-spacing="0.1" fill="#C9C4B6">Clinic management over WhatsApp — patient engagement,</text>
+  <text x="30" y="164" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="400" letter-spacing="0.1" fill="#C9C4B6">AI-assisted monitoring, clinical alerts, treatment profitability.</text>
 
-<line x1="30" y1="282" x2="530" y2="282" stroke="#FFFFFF" stroke-opacity="0.06"/>
-<text x="30" y="307" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#FDDA01">LIVE DEMO ↗</text>
-<text x="530" y="307" text-anchor="end" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#6E7787">sanket-sonwane/madhavbaug-v2</text>
+<!-- loadout -->
+<text x="30" y="196" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.8" fill="#FDDA01">LOADOUT //</text>
+<line x1="112" y1="192.2" x2="530" y2="192.2" stroke="#F5F1E6" stroke-opacity="0.10"/>
+  <path d="M30.00 206 H86.41 L92.41 212 V232 H30.00 Z" fill="#16181D" stroke="#F5F1E6" stroke-opacity="0.16"/>
+  <text x="61.20" y="223.4" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.3" fill="#D9D4C7">FastAPI</text>
+  <path d="M99.41 206 H150.14 L156.14 212 V232 H99.41 Z" fill="#16181D" stroke="#F5F1E6" stroke-opacity="0.16"/>
+  <text x="127.77" y="223.4" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.3" fill="#D9D4C7">Celery</text>
+  <path d="M163.14 206 H242.16 L248.16 212 V232 H163.14 Z" fill="#16181D" stroke="#F5F1E6" stroke-opacity="0.16"/>
+  <text x="205.65" y="223.4" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.3" fill="#D9D4C7">PostgreSQL</text>
+  <path d="M255.16 206 H301.19 L307.19 212 V232 H255.16 Z" fill="#16181D" stroke="#F5F1E6" stroke-opacity="0.16"/>
+  <text x="281.18" y="223.4" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.3" fill="#D9D4C7">React</text>
+
+<!-- footer -->
+<line x1="30" y1="256" x2="530" y2="256" stroke="#F5F1E6" stroke-opacity="0.13"/>
+<rect x="30" y="253.4" width="18" height="5.2" fill="#FDDA01"/>
+<text x="30" y="298" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="800" letter-spacing="1.2" fill="#9BCB4B">LIVE DEMO ↗</text>
+<text x="530" y="298" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="11" font-weight="500" fill="#8B919B">sanket-sonwane/madhavbaug-v2</text>
 </svg>

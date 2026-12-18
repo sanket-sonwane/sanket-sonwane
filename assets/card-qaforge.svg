@@ -2,45 +2,71 @@
 <title id="t">QAForge — live demo: AI-native software quality control plane; five LangGraph agents map API surfaces, execute runtime probes and synthesize decision-ready audit findings with suggested fixes</title>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="0.9" y2="1">
-    <stop offset="0" stop-color="#0E121A"/>
-    <stop offset="0.6" stop-color="#0B0E14"/>
-    <stop offset="1" stop-color="#080A0F"/>
+    <stop offset="0" stop-color="#111215"/>
+    <stop offset="0.55" stop-color="#0B0C0F"/>
+    <stop offset="1" stop-color="#07080A"/>
   </linearGradient>
   <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-    <stop offset="0" stop-color="#FDDA01" stop-opacity="0.10"/>
+    <stop offset="0" stop-color="#FDDA01" stop-opacity="0.13"/>
     <stop offset="1" stop-color="#FDDA01" stop-opacity="0"/>
   </radialGradient>
-  <linearGradient id="pg" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#FDDA01" stop-opacity="0.16"/>
-    <stop offset="1" stop-color="#FDDA01" stop-opacity="0.06"/>
-  </linearGradient>
+  <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse">
+    <circle cx="1.2" cy="1.2" r="0.95" fill="#F5F1E6"/>
+  </pattern>
+  <clipPath id="panel"><path d="M19 1 H559 V317 L541 335 H1 V19 Z"/></clipPath>
 </defs>
 
-<rect x="0.5" y="0.5" width="559" height="335" rx="18" fill="url(#bg)" stroke="#FFFFFF" stroke-opacity="0.10"/>
-<circle cx="530" cy="10" r="190" fill="url(#glow)"/>
+<!-- panel -->
+<path d="M19 1 H559 V317 L541 335 H1 V19 Z" fill="#000" opacity="0.55" transform="translate(3 4)"/>
+<path d="M19 1 H559 V317 L541 335 H1 V19 Z" fill="url(#bg)"/>
+<g clip-path="url(#panel)">
+  <rect x="0" y="0" width="560" height="336" fill="url(#dots)" opacity="0.05"/>
+  <circle cx="520" cy="10" r="190" fill="url(#glow)"/>
+  <path d="M0 336 L560 214 V336 Z" fill="#000" opacity="0.22"/>
+</g>
+<path d="M19 1 H559 V317 L541 335 H1 V19 Z" fill="none" stroke="#FDDA01" stroke-opacity="0.55" stroke-width="1.6"/>
 
-<text x="30" y="56" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2.4" fill="#FDDA01">05</text>
+<!-- watermark -->
+<g transform="translate(466 152) scale(0.92)" fill="none" stroke="#F5F1E6" stroke-opacity="0.075" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M0 -60 L50 -40 V0 C50 32 20 52 0 62 C-20 52 -50 32 -50 0 V-40 Z"/><path d="M-22 2 L-6 20 L26 -18"/>
+</g>
 
-<rect x="477.91" y="37" width="52.09" height="24" rx="12" fill="url(#pg)" fill-opacity="1" stroke="#FDDA01" stroke-opacity="0.45"/>
-<text x="503.95" y="52.5" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#FDDA01">LIVE</text>
+<!-- mission tab -->
+<path d="M1 20 L20 1 H138 L129 29 H1 Z" fill="#FDDA01"/>
+<path d="M142 1 H146 L137 29 H133 Z" fill="#FDDA01" opacity="0.55"/>
+<path d="M149 1 H152 L143 29 H140 Z" fill="#FDDA01" opacity="0.30"/>
+<text x="18" y="20.6" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="800" letter-spacing="1.6" fill="#0A0B0D">MISSION 05</text>
 
-<text x="30" y="116" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="0.2" fill="#FFFFFF">QAForge</text>
+<!-- status pill -->
+<path d="M458.69 17 H523.00 L530.00 24 V43 H458.69 Z" fill="#8CB63C" fill-opacity="0.13" stroke="#8CB63C" stroke-opacity="0.8" stroke-width="1.2"/>
+<circle cx="471.69" cy="30.0" r="2.8" fill="#9BCB4B"/>
+<text x="480.69" y="34.3" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.2" fill="#9BCB4B">LIVE</text>
 
-  <text x="30" y="154" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#A2ACBA">Five LangGraph agents audit your codebase — mapping API</text>
-  <text x="30" y="178" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#A2ACBA">surfaces, firing runtime probes, reporting each gap with a fix.</text>
+<!-- title -->
+<path d="M45.9 107.5 40.7 104.1Q39.8 104.3 38.9 104.3Q35 104.3 33 102Q31 99.8 31 95.4V79.6Q31 75.4 33.1 73.2Q35.1 71 39.1 71Q43 71 45 73.2Q47.1 75.4 47.1 79.6V95.4Q47.1 99.5 45.3 101.8L48.1 103.6ZM39.1 98.3Q39.8 98.3 40.1 97.8Q40.4 97.2 40.5 96.5Q40.5 95.7 40.5 95V79.7Q40.5 78.7 40.3 77.9Q40 77.1 39 77.1Q38.1 77.1 37.8 77.9Q37.5 78.7 37.5 79.7V95.1Q37.5 95.8 37.5 96.5Q37.6 97.3 38 97.8Q38.3 98.3 39.1 98.3Z M50 104 53.2 71.3H64.2L67.3 104H61.2L60.7 98.7H56.8L56.4 104ZM57.2 93.5H60.2L58.8 76.9H58.5Z M70 104V71.3H83.1V77.7H76.6V82.9H82.8V89.2H76.6V104Z M93.9 104.3Q85.6 104.3 85.6 95.7V84.5Q85.6 80.6 87.8 78.2Q90 75.9 93.9 75.9Q97.8 75.9 100 78.2Q102.2 80.6 102.2 84.5V95.7Q102.2 104.3 93.9 104.3ZM93.9 99.2Q94.7 99.2 95.1 98.6Q95.4 98 95.4 97V83.4Q95.4 81 93.9 81Q92.3 81 92.3 83.4V97Q92.3 98 92.7 98.6Q93.1 99.2 93.9 99.2Z M105.4 104V76.2H112.1V79.3Q112.6 77.7 113.8 76.7Q115.1 75.8 116.9 75.8V81.4Q116.1 81.4 115 81.6Q113.8 81.7 113 82Q112.1 82.3 112.1 82.7V104Z M126.7 108.8Q124.8 108.8 123.4 108.6Q122 108.4 120.9 107.9Q119.9 107.4 118.8 106.5L121 102.7Q123.4 104.1 125.9 104.1Q127.5 104.1 128.2 103.1Q129 102.1 129 100.5V97.7Q128.2 100.6 124.8 100.6Q122.8 100.6 121.6 99.6Q120.3 98.7 119.8 97.1Q119.2 95.5 119.2 93.5V83.5Q119.2 81.2 119.7 79.5Q120.2 77.8 121.4 76.8Q122.6 75.9 124.8 75.9Q126.6 75.9 127.6 76.8Q128.7 77.7 129 79.3V76.2H135.8V100Q135.8 104.8 133.6 106.8Q131.4 108.8 126.7 108.8ZM127.5 95.6Q129 95.6 129 92.8V83.3Q129 82.5 128.6 81.7Q128.1 80.9 127.4 80.9Q126.4 80.9 126.2 81.7Q125.9 82.4 125.9 83.3V92.8Q125.9 93.8 126.2 94.7Q126.4 95.6 127.5 95.6Z M146.9 104.3Q143.9 104.3 142.2 103.2Q140.4 102.1 139.6 100Q138.9 97.9 138.9 94.9V83.7Q138.9 79.9 141.1 77.9Q143.3 75.9 147.2 75.9Q155.2 75.9 155.2 83.7V85.8Q155.2 89.4 155.2 90.7H145.5V96.1Q145.5 96.8 145.6 97.5Q145.7 98.2 146 98.7Q146.3 99.2 147.1 99.2Q148.1 99.2 148.4 98.3Q148.6 97.4 148.6 95.9V93.3H155.2V94.8Q155.2 98 154.5 100.1Q153.7 102.2 151.9 103.2Q150 104.3 146.9 104.3ZM145.5 87.4H148.6V83.6Q148.6 82.1 148.3 81.5Q147.9 80.8 147.1 80.8Q146.3 80.8 145.9 81.5Q145.5 82.1 145.5 83.6Z" fill="#000" opacity="0.6" transform="translate(2.5 3)"/>
+<path d="M45.9 107.5 40.7 104.1Q39.8 104.3 38.9 104.3Q35 104.3 33 102Q31 99.8 31 95.4V79.6Q31 75.4 33.1 73.2Q35.1 71 39.1 71Q43 71 45 73.2Q47.1 75.4 47.1 79.6V95.4Q47.1 99.5 45.3 101.8L48.1 103.6ZM39.1 98.3Q39.8 98.3 40.1 97.8Q40.4 97.2 40.5 96.5Q40.5 95.7 40.5 95V79.7Q40.5 78.7 40.3 77.9Q40 77.1 39 77.1Q38.1 77.1 37.8 77.9Q37.5 78.7 37.5 79.7V95.1Q37.5 95.8 37.5 96.5Q37.6 97.3 38 97.8Q38.3 98.3 39.1 98.3Z M50 104 53.2 71.3H64.2L67.3 104H61.2L60.7 98.7H56.8L56.4 104ZM57.2 93.5H60.2L58.8 76.9H58.5Z M70 104V71.3H83.1V77.7H76.6V82.9H82.8V89.2H76.6V104Z M93.9 104.3Q85.6 104.3 85.6 95.7V84.5Q85.6 80.6 87.8 78.2Q90 75.9 93.9 75.9Q97.8 75.9 100 78.2Q102.2 80.6 102.2 84.5V95.7Q102.2 104.3 93.9 104.3ZM93.9 99.2Q94.7 99.2 95.1 98.6Q95.4 98 95.4 97V83.4Q95.4 81 93.9 81Q92.3 81 92.3 83.4V97Q92.3 98 92.7 98.6Q93.1 99.2 93.9 99.2Z M105.4 104V76.2H112.1V79.3Q112.6 77.7 113.8 76.7Q115.1 75.8 116.9 75.8V81.4Q116.1 81.4 115 81.6Q113.8 81.7 113 82Q112.1 82.3 112.1 82.7V104Z M126.7 108.8Q124.8 108.8 123.4 108.6Q122 108.4 120.9 107.9Q119.9 107.4 118.8 106.5L121 102.7Q123.4 104.1 125.9 104.1Q127.5 104.1 128.2 103.1Q129 102.1 129 100.5V97.7Q128.2 100.6 124.8 100.6Q122.8 100.6 121.6 99.6Q120.3 98.7 119.8 97.1Q119.2 95.5 119.2 93.5V83.5Q119.2 81.2 119.7 79.5Q120.2 77.8 121.4 76.8Q122.6 75.9 124.8 75.9Q126.6 75.9 127.6 76.8Q128.7 77.7 129 79.3V76.2H135.8V100Q135.8 104.8 133.6 106.8Q131.4 108.8 126.7 108.8ZM127.5 95.6Q129 95.6 129 92.8V83.3Q129 82.5 128.6 81.7Q128.1 80.9 127.4 80.9Q126.4 80.9 126.2 81.7Q125.9 82.4 125.9 83.3V92.8Q125.9 93.8 126.2 94.7Q126.4 95.6 127.5 95.6Z M146.9 104.3Q143.9 104.3 142.2 103.2Q140.4 102.1 139.6 100Q138.9 97.9 138.9 94.9V83.7Q138.9 79.9 141.1 77.9Q143.3 75.9 147.2 75.9Q155.2 75.9 155.2 83.7V85.8Q155.2 89.4 155.2 90.7H145.5V96.1Q145.5 96.8 145.6 97.5Q145.7 98.2 146 98.7Q146.3 99.2 147.1 99.2Q148.1 99.2 148.4 98.3Q148.6 97.4 148.6 95.9V93.3H155.2V94.8Q155.2 98 154.5 100.1Q153.7 102.2 151.9 103.2Q150 104.3 146.9 104.3ZM145.5 87.4H148.6V83.6Q148.6 82.1 148.3 81.5Q147.9 80.8 147.1 80.8Q146.3 80.8 145.9 81.5Q145.5 82.1 145.5 83.6Z" fill="#F5F1E6"/>
 
-    <rect x="30.00" y="224" width="83.88" height="26" rx="13" fill="#14171F" stroke="#FFFFFF" stroke-opacity="0.12"/>
-    <text x="71.94" y="241.5" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.3" fill="#C9D2DD">LangGraph</text>
-    <rect x="121.88" y="224" width="64.41" height="26" rx="13" fill="#14171F" stroke="#FFFFFF" stroke-opacity="0.12"/>
-    <text x="154.08" y="241.5" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.3" fill="#C9D2DD">FastAPI</text>
-    <rect x="194.29" y="224" width="61.69" height="26" rx="13" fill="#14171F" stroke="#FFFFFF" stroke-opacity="0.12"/>
-    <text x="225.13" y="241.5" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.3" fill="#C9D2DD">Next.js</text>
-    <rect x="263.98" y="224" width="81.67" height="26" rx="13" fill="#14171F" stroke="#FFFFFF" stroke-opacity="0.12"/>
-    <text x="304.81" y="241.5" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.3" fill="#C9D2DD">TypeScript</text>
-    <rect x="353.65" y="224" width="76.05" height="26" rx="13" fill="#14171F" stroke="#FFFFFF" stroke-opacity="0.12"/>
-    <text x="391.68" y="241.5" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.3" fill="#C9D2DD">Supabase</text>
+<!-- description -->
+  <text x="30" y="140" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="400" letter-spacing="0.1" fill="#C9C4B6">Five LangGraph agents audit your codebase — mapping API</text>
+  <text x="30" y="164" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="400" letter-spacing="0.1" fill="#C9C4B6">surfaces, firing runtime probes, reporting each gap with a fix.</text>
 
-<line x1="30" y1="282" x2="530" y2="282" stroke="#FFFFFF" stroke-opacity="0.06"/>
-<text x="30" y="307" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#FDDA01">LIVE DEMO ↗</text>
-<text x="530" y="307" text-anchor="end" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#6E7787">sanket-sonwane/QA-Agent-</text>
+<!-- loadout -->
+<text x="30" y="196" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.8" fill="#FDDA01">LOADOUT //</text>
+<line x1="112" y1="192.2" x2="530" y2="192.2" stroke="#F5F1E6" stroke-opacity="0.10"/>
+  <path d="M30.00 206 H105.88 L111.88 212 V232 H30.00 Z" fill="#16181D" stroke="#F5F1E6" stroke-opacity="0.16"/>
+  <text x="70.94" y="223.4" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.3" fill="#D9D4C7">LangGraph</text>
+  <path d="M118.88 206 H175.29 L181.29 212 V232 H118.88 Z" fill="#16181D" stroke="#F5F1E6" stroke-opacity="0.16"/>
+  <text x="150.08" y="223.4" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.3" fill="#D9D4C7">FastAPI</text>
+  <path d="M188.29 206 H241.98 L247.98 212 V232 H188.29 Z" fill="#16181D" stroke="#F5F1E6" stroke-opacity="0.16"/>
+  <text x="218.13" y="223.4" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.3" fill="#D9D4C7">Next.js</text>
+  <path d="M254.98 206 H328.65 L334.65 212 V232 H254.98 Z" fill="#16181D" stroke="#F5F1E6" stroke-opacity="0.16"/>
+  <text x="294.81" y="223.4" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.3" fill="#D9D4C7">TypeScript</text>
+  <path d="M341.65 206 H409.70 L415.70 212 V232 H341.65 Z" fill="#16181D" stroke="#F5F1E6" stroke-opacity="0.16"/>
+  <text x="378.67" y="223.4" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.3" fill="#D9D4C7">Supabase</text>
+
+<!-- footer -->
+<line x1="30" y1="256" x2="530" y2="256" stroke="#F5F1E6" stroke-opacity="0.13"/>
+<rect x="30" y="253.4" width="18" height="5.2" fill="#FDDA01"/>
+<text x="30" y="298" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="800" letter-spacing="1.2" fill="#9BCB4B">LIVE DEMO ↗</text>
+<text x="530" y="298" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="11" font-weight="500" fill="#8B919B">sanket-sonwane/QA-Agent-</text>
 </svg>
